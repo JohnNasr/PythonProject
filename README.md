@@ -2,13 +2,13 @@
 
 
 
-\## About
+## About
 
 A gaming cafe management system built using only python.
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -17,7 +17,7 @@ A gaming cafe management system built using only python.
 
 
 
-\## How to use:
+## How to use:
 
 
 
